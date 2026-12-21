@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ai153-netizen.github.io/picklemuse-invite/sitemap.xml
