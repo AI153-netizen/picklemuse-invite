@@ -11,5 +11,5 @@
    ※ 절대 service_role(secret) 키를 넣지 마세요! anon public 키만 공개돼도 되는 키예요.
    ===================================================================== */
 
-window.SUPABASE_URL = "";
-window.SUPABASE_ANON_KEY = "";
+window.SUPABASE_URL = "https://ncpagnwuizckkzqtmcge.supabase.co";
+window.SUPABASE_ANON_KEY = "sb_publishable_rimFWZu0UdzZFgIzcLPWEw_m75KBQrd";
